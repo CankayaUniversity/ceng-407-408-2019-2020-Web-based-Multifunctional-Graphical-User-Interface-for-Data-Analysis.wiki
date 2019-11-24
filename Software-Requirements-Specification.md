@@ -37,3 +37,5 @@ The loaded dataset is prepared for visualization. At this stage, the system appl
 * Visualization Tools
 * Interractive Interface
 * Download the Report
+### 3.1.2 Brief Descprition
+The figure shows the interaction between the actor and the system. The users can see the visualized form of data by uploading their data. Interractive Interface provides the users to visualize the graphics associated with the chosen attribute. Users also can change the type of graphics. After all the operations are done, they can download the visualization and analysis report. 
