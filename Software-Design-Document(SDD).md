@@ -1,5 +1,5 @@
 ## Welcome to the Graphical User Interface for Data Analysis Page
-# Software Requirements Specification
+# Software Design Document(SDD)
 ## 1. Introduction
 This document is the software requirement specification documet for the Web-based Multifunctional Graphical User Interface for Data Analysis and Visualization-WMGUIDAV Project, briefly Web App Data Analysis and Visualization - WADAV. This system allows users to analyze their data without using any desktop application.
 ### 1.1 Purpose
