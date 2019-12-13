@@ -3,7 +3,7 @@
 This document is the software requirement specification documet for the Web-based Multifunctional Graphical User Interface for Data Analysis and Visualization-WMGUIDAV Project, briefly Web App Data Analysis and Visualization - WADAV. This system allows users to analyze their data without using any desktop application.
 ### 1.1 Purpose
 The purpose of this document is to outline requirements for the WADAV. This document describes the general concept and explains the required features of the system. It describes the interfaces, user characteristics, functionalities, and constraints of the system to make the specifications confirmed and to make a reference for the development phase of the system.
-### 1.2 Ovewview
+### 1.2 Overview
 WADAV is a web-based development environment that enables users of all technical skill levels to create interactive visualizations via a graphical user interface. Users upload data and decide how to visualize it on a chart or graph. As a user builds a project, he or she interacts with the visualization via a live preview. Once finished, download the graphs and report of data analysis. 
 ### 1.3 Definitions, acronyms, and abbreviations
 * Analysis - Detailed examination of the elements or structure of something.
