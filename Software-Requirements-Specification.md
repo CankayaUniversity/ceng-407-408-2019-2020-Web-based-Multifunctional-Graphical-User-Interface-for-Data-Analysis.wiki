@@ -5,6 +5,25 @@ This document is the software requirement specification documet for the Web-base
 The purpose of this document is to outline requirements for the WADAV. This document describes the general concept and explains the required features of the system. It describes the interfaces, user characteristics, functionalities, and constraints of the system to make the specifications confirmed and to make a reference for the development phase of the system.
 ### 1.2 Overview
 WADAV is a web-based development environment that enables users of all technical skill levels to create interactive visualizations via a graphical user interface. Users upload data and decide how to visualize it on a chart or graph. As a user builds a project, he or she interacts with the visualization via a live preview. Once finished, download the graphs and report of data analysis. 
+## Development Responsibility
+  1-Different data import option
+  2- Mapping capability
+  3- Visualizations can make complex topics easy to understand.
+  4- Compare data by time intervals
+  5- Ability to obtain snapshots of data
+  6- Highly customizable and extensible
+  7 - Embedding graphics into websites and applications should be easy.
+  8- Stacked graph charts are an effective way to compare and contrast data.
+  9- Scatter plots are a simple way to represent data trends.
+ 10-Line charts are effective at showing trends and comparisons.
+ 11-Scatter plots can show a multitude of data, especially when color-coded to show more points
+ 12- Chord diagrams show relationships between groups of entries.
+ 13 -Dashboards can showcase numerous data visualizations side by side.
+ 14 - Bubble charts can showcase numerous data points simultaneously.
+ 15- Multi-axis line charts are better when they're annotated (this one uses tooltips when hovering over points on the lines).
+ 16 -Stacked area line charts are visually striking visualizations.
+
+
 ### 1.3 Definitions, acronyms, and abbreviations
 * Analysis - Detailed examination of the elements or structure of something.
 * Data Set - A data source or data subset.
