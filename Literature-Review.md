@@ -4,7 +4,7 @@
 * [Data Analysis](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Web-based-Multifunctional-Graphical-User-Interface-for-Data-Analysis/wiki/_new#data-analysis)
 * [Data Visualization](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Web-based-Multifunctional-Graphical-User-Interface-for-Data-Analysis/wiki/_new#data-visualization)
 * [Data Analysis and Visualization Tools](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Web-based-Multifunctional-Graphical-User-Interface-for-Data-Analysis/wiki/_new#data-analysis-and-visualization-tools)
-* Conclusion
+* [Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Web-based-Multifunctional-Graphical-User-Interface-for-Data-Analysis/wiki/Literature-Review#conclusion)
 * [Referances](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Web-based-Multifunctional-Graphical-User-Interface-for-Data-Analysis/wiki/_new#referances)
 
 ### Introduction
