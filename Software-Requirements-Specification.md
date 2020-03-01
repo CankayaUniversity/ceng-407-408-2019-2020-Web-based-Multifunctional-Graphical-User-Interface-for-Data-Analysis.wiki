@@ -1,8 +1,14 @@
 # Software Requirements Specification
 ## 1. Introduction
-This document is the software requirement specification document for the Web-based Multifunctional Graphical User Interface for Data Analysis and Visualization-WMGUIDAV Project, briefly Web App Data Analysis and Visualization - WADAV. This system allows users to analyze their data without using any desktop application.
+This document is the software requirement specification document for the Web-based Multifunctional Graphical User Interface for Data Analysis and Visualization-WMGUIDAV Project, briefly Web App Data Analysis and Visualization - WADAV. This system allows users to analyze their data without using any desktop application. 
+The graphic representation of the data, which does not make sense when examined alone, is called data visualization. Using visualization to understand the data that we have acquired more quickly is one of the best methods. In data visualization, we can interpret the patterns of our data, the correlations between them, the outliers, etc. Data visualization, which is a rapidly growing data interpretation technique in the world, is used by many people.
 ### 1.1 Purpose
-The purpose of this document is to outline requirements for the WADAV. This document describes the general concept and explains the required features of the system. It describes the interfaces, user characteristics, functionalities, and constraints of the system to make the specifications confirmed and to refer to the development phase of the system.
+According to the World Economic Forum, the world generates 2.5 quintillion bytes of data every single day, and 90% of all data has been generated in the last two years. When we look at the number, it is big enough and none of the people’s capabilities are enough to interpret and understand those amount of data. We can make it faster by using data visualization. We can understand that this product is very useful.  
+This document describes the general concept and explains the required features of the system. It describes the interfaces, user characteristics, functionalities, and constraints of the system to make the specifications confirmed and refer to the development phase of the system.
+
+###What are we building?
+We are building an interactive web-based data analysis system. that is useful for visualizing the data sets which are numeric. The datasets that we will be dealing with are completely numeric. Therefore, we don’t need to apply future engineering on the step of the data preprocessing. We will just focus on the general data preprocessing.
+
 ### 1.2 Overview
 WADAV is a web-based development environment that enables users of all technical skill levels to create interactive visualizations via a graphical user interface. Users upload data and decide how to visualize it on a chart or graph. As a user builds a project, he or she interacts with the visualization via a live preview. Once finished, download the graphs and report of data analysis. 
 ## Development Responsibility
@@ -57,4 +63,5 @@ The loaded dataset is prepared for visualization. At this stage, the system appl
 * Interactive Interface
 * Download the Report
 ### 3.1.2 Brief Description
-The figure shows the interaction between the actor and the system. The users can see the visualized form of data by uploading their data. Interactive Interface provides users to visualize the graphics associated with the chosen attribute. Users also can change the type of graphics. After all the operations are done, they can download the visualization and analysis report. 
+The figure shows the interaction between the actor and the system. The users can see the visualized form of data by uploading their data. Interactive Interface provides users to visualize the graphics associated with the chosen attribute. 
+The user also can choose the analysis methods supported by visualizations tools that can change the type of graphics. After all the operations are done, they can download the visualization and analysis report.
