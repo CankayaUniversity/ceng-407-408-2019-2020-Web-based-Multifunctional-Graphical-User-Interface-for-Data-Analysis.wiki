@@ -33,14 +33,14 @@ Instead of stacking all the data in one place, we thought of using MySQL, which 
 
 
 ## 3.	Architecture Design
-In this process, during which the project report was prepared, we examined many similar applications and platforms to determine our development methods and the way we will take them. We have examined the methods of data preprocessing, data cleaning data analysis, and data visualization of these applications and platforms. As a result of these investigations, we have determined the paths we want to follow. The following table shows different platforms’  techniques for doing the visualization.
+In this process, during which the project report was prepared, we examined many similar applications and platforms to determine our development methods and the way we will take them. We have examined the methods of data preprocessing, data cleaning data analysis and data visualization of these applications and platforms. As a result of these investigations, we have determined the paths we want to follow. The following table shows different platforms’  techniques for doing the visualization.
 Sütun1	Big ML	Exploratory.io	Orange
 Classification	Decision Tree - Deepnets	Decision Tree - Random Forest	Decision Tree - Random Forest - KNN
 Regression	Linear Regression - Logistic Regression - Deepnets	Linear Regression Logistic Regression Random Forest	Linear Regression - Logistic Regression - SVM
 Analysis	Cluster Analysis - Time Series - Anomaly Detection	Correlation - Distance - Market Basket - Principal Component	Distance - ROC Analysis - Time Series - Correspondence Analysis
 Clustering	K-Mean & G-Mean	K-Mean	K-Mean - Hierarchical Clustering - Louvain Clustering
 Visualization	Scatter & Histogram Plot - Pie Chart - Cluster & Tree Visualization	Pivot - Table - Bar - Line - Area - Density - Scatter - Histogram - Word Cloud - Heatmap	Scatter - Histogram - Line - Box Plot - Mosaic Sieve - Venn Diagram - Pythagorean Tree
-Interactivity	Create a table by selected elements for graphics.	Select the part of data, analysis & visualize the selected part.	 Instruct visualization to send out a data subset that corresponds to the selected part of visualization
+Interactivity	Create a table by selected elements for graphics.	Select the part of data, analysis & visualize the selected part.	 Instruct visualization to send out a data subset that corresponds to the selected part of the visualization
 User-Interface	Web-Based	Desktop Application	Desktop Application
 Data Type	CSV - TSV - ZIP	CSV - Excel - JSON - Log File - SAS/SPSS/STATA	
 Extras		Wilconox Test - Kruskal-Wallis Test - Chi-Square Test - Normality Test	
@@ -48,16 +48,23 @@ Table of similar applications and methods
 ### Data Preprocessing
 The data preprocessing step is one of the most important steps. We basically prepare the dataset we will be using. We make it more useful, convenient. On this data preprocessing step, we will follow the steps as Data Cleaning, Data Transformation, Data Reduction. These are the general steps on Data Preprocessing.
 
-### DATA CLEANING: We basically start the preprocessing first cleaning the data. While collecting data, data is not always presented to us as we want. During the collection phase, data may be missing, that is, missing values. If we do not have enough data, we can delete or ignore that tuple because we will not have a good analysis.  If we have enough data but have a small number of missing values then we can fill the gaps. On this step, we have to decide how to fill the gaps. There are certain ways. We can fill the gaps with the mean of the attribute or with the most possible value in the attribute values.
+### DATA CLEANING
+We basically start the preprocessing first cleaning the data. While collecting data, data is not always presented to us as we want. During the collection phase, data may be missing, that is, missing values. If we do not have enough data, we can delete or ignore that tuple because we will not have a good analysis.  If we have enough data but have a small number of missing values then we can fill the gaps. On this step, we have to decide how to fill the gaps. There are certain ways. We can fill the gaps with the mean of the attribute or with the most possible value in the attribute values.
 
 Again, the data may not be in the range we want during the collection phase. At this point, the machine may not be able to detect this. There are also certain methods to handle these kinds of data.   
-### Binding method: On sorted data, we can use this method to be able to have smooth data. The data in the attribute is divided into equal parts and each part of the dataset is handled individually.
-### Regression: To make the data smooth, it is fitted to a regression function. The regression function may be linear or non-linear. 
-### DATA TRANSFORMATION: This is another good way to prepare our data. In this step, data is transformed into appropriate forms. There are also several types of doing this step.
-### Normalization: It used to scale the data in a specific range.
+### Binding method
+ On sorted data, we can use this method to be able to have smooth data. The data in the attribute is divided into equal parts and each part of the dataset is handled individually.
+### Regression
+ To make the data smooth, it is fitted to a regression function. The regression function may be linear or non-linear. 
+### DATA TRANSFORMATION
+ This is another good way to prepare our data. In this step, data is transformed into appropriate forms. There are also several types of doing this step.
+### Normalization
+ It used to scale the data in a specific range.
 Attribute Selection: sometimes it is necessary to add a new attribute except for the attribute used in the dataset. On the other hand, we may have to delete an attribute/attribute.
-Dicrezetization: I divide the range of a continuous attribute into intervals.
-### DATA REDUCTION: Data may be repeated in a huge amount of data. This data reduction handling method, we deal with data reduction. 
+### Dicrezetization
+ I divide the range of a continuous attribute into intervals.
+### DATA REDUCTION
+ Data may be repeated in a huge amount of data. This data reduction handling method, we deal with data reduction. 
 Dimensionality reduction: It removes unnecessary and unimportant attributes.
 After all of the data preprocessing steps, we can play with our data with better results.
 We will apply certain algorithms to cluster or to classify our data. Then we can visualize the uploaded data.
