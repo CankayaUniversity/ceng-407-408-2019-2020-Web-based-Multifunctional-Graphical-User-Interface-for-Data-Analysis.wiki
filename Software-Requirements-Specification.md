@@ -6,7 +6,7 @@ The graphic representation of the data, which does not make sense when examined 
 According to the World Economic Forum, the world generates 2.5 quintillion bytes of data every single day, and 90% of all data has been generated in the last two years. When we look at the number, it is big enough and none of the people’s capabilities are enough to interpret and understand those amount of data. We can make it faster by using data visualization. We can understand that this product is very useful.  
 This document describes the general concept and explains the required features of the system. It describes the interfaces, user characteristics, functionalities, and constraints of the system to make the specifications confirmed and refer to the development phase of the system.
 
-###What are we building?
+### What are we building?
 We are building an interactive web-based data analysis system. that is useful for visualizing the data sets which are numeric. The datasets that we will be dealing with are completely numeric. Therefore, we don’t need to apply future engineering on the step of the data preprocessing. We will just focus on the general data preprocessing.
 
 ### 1.2 Overview
