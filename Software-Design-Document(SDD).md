@@ -13,22 +13,22 @@ As a storage system, we have thought of a platform where large amounts of data c
 Instead of stacking all the data in one place, we thought of using MySQL, which stores it in different tables and databases. The control, optimization, and repair of the tables are done quickly. Finally, we thought of using HTML5 and CSS3 to visualize the project (website). It has advantages such as working together using the same database common, making it easy to use for everyone.
 
 ### 2.1.	Development Responsibility
-•	Different data import option
-•	Mapping capability
-•	Visualizations can make complex topics easy to understand.
-•	Compare data by time intervals
-•	Ability to obtain snapshots of data
-•	Highly customizable and extensible
-•	Embedding graphics into websites and applications should be easy.
-•	Stacked graph charts are an effective way to compare and contrast data.
-•	Scatter plots are a simple way to represent data trends.
-•	Line charts are effective at showing trends and comparisons.
-•	Scatter plots can show a multitude of data, especially when color-coded to show more points
-•	Chord diagrams show relationships between groups of entries.
-•	Dashboards can showcase numerous data visualizations side by side.
-•	Bubble charts can showcase numerous data points simultaneously.
-•	Multi-axis line charts are better when they're annotated (this one uses tooltips when hovering over points on the lines).
-•	Stacked area line charts are visually striking visualizations.
+*  •      Different data import option
+*  •	Mapping capability
+*  •	Visualizations can make complex topics easy to understand.
+*  •	Compare data by time intervals
+*  •	Ability to obtain snapshots of data
+*  •	Highly customizable and extensible
+*  •	Embedding graphics into websites and applications should be easy.
+*  •	Stacked graph charts are an effective way to compare and contrast data.
+*  •	Scatter plots are a simple way to represent data trends.
+*  •	Line charts are effective at showing trends and comparisons.
+*  •	Scatter plots can show a multitude of data, especially when color-coded to show more points
+*  •	Chord diagrams show relationships between groups of entries.
+*  •	Dashboards can showcase numerous data visualizations side by side.
+*  •	Bubble charts can showcase numerous data points simultaneously.
+*  •	Multi-axis line charts are better when they're annotated (this one uses tooltips when hovering over points on the lines).
+*  •	Stacked area line charts are visually striking visualizations.
 
 
 
