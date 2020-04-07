@@ -29,7 +29,7 @@ Visualization	 Any technique for creating images, diagrams to communicate a mess
 ### 1.5 Overview
 WADAV is a web-based development environment that enables users of all technical skill levels to create interactive visualizations via a graphical user interface. Users upload data and decide how to visualize it on a chart or graph. As a user builds a project, he or she interacts with the visualization via a live preview. Once finished, download the graphs and report of data analysis. 
 
-## 1.6 Development Responsibility
+### 1.6 Development Responsibility
 
 *	Different data import option.
 *	Mapping capability.
